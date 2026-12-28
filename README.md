@@ -131,5 +131,11 @@ public class HelloWorldFacade extends EmsServiceFacade {
 
 ```
 
+## License
+
+ErlangMS is distributed under the [Apache License, Version 2.0](LICENSE), for material that the project maintainers are authorized to license under these terms.
+
+Third-party code and previously contributed material remain subject to their respective copyright and license terms. Their permissions and notices must be reviewed and preserved before the licensing change is finalized.
+
 
 
